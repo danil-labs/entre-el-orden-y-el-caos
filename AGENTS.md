@@ -76,3 +76,5 @@ Los agentes siguen la especificación v1 de agent-creator
 `.agents/agents/<nombre>/agent.md`; el flujo habitual es
 simulador y bibliotecario → redactor → revisor → de vuelta al dueño de cada observación.
 El paper lo da por terminado la persona, no un agente.
+
+- **Datos de clientes prohibidos:** Nunca uses nombres, dominios, correos, teléfonos ni `org_id` de clientes reales en código, ejemplos, placeholders, tests ni docs. Usa siempre ejemplos neutros y sintéticos y nunca guardes listas de clientes en el repo.
